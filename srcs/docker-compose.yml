@@ -4,7 +4,7 @@ version: "3.8"
 services:
 #mariadb
   mariadb:
-    image: mariadb:jfatfat
+    image: mariadb
     container_name: mariadb
     build: ./requirements/mariadb
     volumes:
@@ -21,7 +21,7 @@ services:
       retries: 10
   #wordpress
   wordpress:
-    image: wordpress:jfatfat
+    image: wordpress
     container_name: wordpress
     build: ./requirements/wordpress
     depends_on:
@@ -36,7 +36,7 @@ services:
     restart: always
   #nginx
   nginx:
-    image: nginx:jfatfat
+    image: nginx
     container_name: nginx
     build: ./requirements/nginx
     ports:
