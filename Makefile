@@ -1,5 +1,5 @@
-WP_DATA = /home/jfatfat/data/wordpress #define the path to the wordpress data
-DB_DATA = /home/jfatfat/data/mariadb #define the path to the mariadb data
+WP_DATA = /home/msarkis/data/wordpress #define the path to the wordpress data
+DB_DATA = /home/msarkis/data/mariadb #define the path to the mariadb data
 
 # default target
 all: up

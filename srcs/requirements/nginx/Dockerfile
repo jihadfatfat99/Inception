@@ -14,7 +14,7 @@ RUN mkdir -p /etc/nginx/ssl
 
 # generate the ssl certificate
 RUN openssl req -x509 -nodes -out /etc/nginx/ssl/inception.crt -keyout \
-    /etc/nginx/ssl/inception.key -subj "/C=LB/ST=BA/L=BA/O=42/OU=42/CN=jfatfat.42.fr/UID=jfatfat"
+    /etc/nginx/ssl/inception.key -subj "/C=LB/ST=BA/L=BA/O=42/OU=42/CN=msarkis.42.fr/UID=msarkis"
 
 # copy the nginx configuration file
 COPY ./nginx.conf /etc/nginx/nginx.conf
